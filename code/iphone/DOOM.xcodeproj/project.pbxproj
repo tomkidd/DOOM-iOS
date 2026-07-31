@@ -10,7 +10,7 @@
 		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
 		4333CCE80F5CC23E00AE2B6F /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4333CCE70F5CC23E00AE2B6F /* AudioToolbox.framework */; };
 		4364BF3F0F5CB25900F29317 /* dist.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4364BF3E0F5CB25900F29317 /* dist.plist */; };
-		43CF02FF0F56974E00E4A23D /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		43CF02FF0F56974E00E4A23D /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		43CF030A0F56D5C200E4A23D /* iphone_loop.c in Sources */ = {isa = PBXBuildFile; fileRef = 43CF03090F56D5C200E4A23D /* iphone_loop.c */; };
 		43E8D2E10F4FC61E003F09B2 /* iphone_main.c in Sources */ = {isa = PBXBuildFile; fileRef = 43E8D2DF0F4FC61E003F09B2 /* iphone_main.c */; };
 		43E8D4E00F51B48B003F09B2 /* OpenAL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43E8D4DF0F51B48B003F09B2 /* OpenAL.framework */; };
@@ -106,7 +106,7 @@
 		72F1F9BD0F96C18800AD49AC /* tess.c in Sources */ = {isa = PBXBuildFile; fileRef = 72F1F9B00F96C18800AD49AC /* tess.c */; };
 		72F1F9BE0F96C18800AD49AC /* tessmono.c in Sources */ = {isa = PBXBuildFile; fileRef = 72F1F9B20F96C18800AD49AC /* tessmono.c */; };
 		A10638C3216EBC5A00BDE196 /* doom2.wad in Resources */ = {isa = PBXBuildFile; fileRef = A10638C2216EBC5A00BDE196 /* doom2.wad */; };
-		A10638C8216EF7C700BDE196 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A10638C8216EF7C700BDE196 /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A10638C9216EF7C700BDE196 /* r_drawflush.inl in Resources */ = {isa = PBXBuildFile; fileRef = A1A63E3020563345000955AE /* r_drawflush.inl */; };
 		A10638CA216EF7C700BDE196 /* SliderSkull~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = C8139AB413FADA9D0094C2C0 /* SliderSkull~ipad.png */; };
 		A10638CB216EF7C700BDE196 /* SliderSkull@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C8139AB213FADA800094C2C0 /* SliderSkull@2x.png */; };
@@ -360,7 +360,7 @@
 		A10639C8216EF7C700BDE196 /* GameController.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1B98E08207EFF8B00827A46 /* GameController.framework */; };
 		A10639C9216EF7C700BDE196 /* OpenAL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1B98E09207EFF8B00827A46 /* OpenAL.framework */; };
 		A10639D4216EF86700BDE196 /* doom2.wad in Resources */ = {isa = PBXBuildFile; fileRef = A10638C2216EBC5A00BDE196 /* doom2.wad */; };
-		A10639D7216EFCEE00BDE196 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A10639D7216EFCEE00BDE196 /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A10639D8216EFCEE00BDE196 /* dist.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4364BF3E0F5CB25900F29317 /* dist.plist */; };
 		A10639D9216EFCEE00BDE196 /* DOOM_57.png in Resources */ = {isa = PBXBuildFile; fileRef = C8D1CF6713DE1EB600F0EAC6 /* DOOM_57.png */; };
 		A10639DA216EFCEE00BDE196 /* DOOM_114.png in Resources */ = {isa = PBXBuildFile; fileRef = C8D1CF6913DE1EF500F0EAC6 /* DOOM_114.png */; };
@@ -630,7 +630,7 @@
 		A1063AE5216EFCEE00BDE196 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EDD2760A11C2B19E004A9B9B /* UIKit.framework */; };
 		A1063AF2216EFD9900BDE196 /* tnt.wad in Resources */ = {isa = PBXBuildFile; fileRef = A1063AF0216EFD9800BDE196 /* tnt.wad */; };
 		A1063AF3216EFD9900BDE196 /* plutonia.wad in Resources */ = {isa = PBXBuildFile; fileRef = A1063AF1216EFD9800BDE196 /* plutonia.wad */; };
-		A1063AF6216F012000BDE196 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A1063AF6216F012000BDE196 /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A1063AF7216F012000BDE196 /* r_drawflush.inl in Resources */ = {isa = PBXBuildFile; fileRef = A1A63E3020563345000955AE /* r_drawflush.inl */; };
 		A1063AF8216F012000BDE196 /* SliderSkull~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = C8139AB413FADA9D0094C2C0 /* SliderSkull~ipad.png */; };
 		A1063AF9216F012000BDE196 /* SliderSkull@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C8139AB213FADA800094C2C0 /* SliderSkull@2x.png */; };
@@ -900,7 +900,7 @@
 		A12302FB205783E70075CBAD /* prboom.wad in Resources */ = {isa = PBXBuildFile; fileRef = A12302F8205783E70075CBAD /* prboom.wad */; };
 		A12302FD205783E70075CBAD /* base.iPack in Resources */ = {isa = PBXBuildFile; fileRef = A12302FA205783E70075CBAD /* base.iPack */; };
 		A176AC09206492DD00A96B7E /* EpisodeCell~ipad.xib in Resources */ = {isa = PBXBuildFile; fileRef = A176AC08206492DD00A96B7E /* EpisodeCell~ipad.xib */; };
-		A1870808216EB633006C013F /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A1870808216EB633006C013F /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A1870809216EB633006C013F /* dist.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4364BF3E0F5CB25900F29317 /* dist.plist */; };
 		A187080A216EB633006C013F /* DOOM_57.png in Resources */ = {isa = PBXBuildFile; fileRef = C8D1CF6713DE1EB600F0EAC6 /* DOOM_57.png */; };
 		A187080B216EB633006C013F /* DOOM_114.png in Resources */ = {isa = PBXBuildFile; fileRef = C8D1CF6913DE1EF500F0EAC6 /* DOOM_114.png */; };
@@ -1336,7 +1336,7 @@
 		A1B98E62207F025600827A46 /* ResumeButton.png in Resources */ = {isa = PBXBuildFile; fileRef = C81E104A13E1CCA000B1049A /* ResumeButton.png */; };
 		A1B98E63207F025600827A46 /* SelectedBracket.png in Resources */ = {isa = PBXBuildFile; fileRef = C81E104B13E1CCA000B1049A /* SelectedBracket.png */; };
 		A1B98E64207F025600827A46 /* idGinzaNar-Md2.otf in Resources */ = {isa = PBXBuildFile; fileRef = C81E0E5D13E076E400B1049A /* idGinzaNar-Md2.otf */; };
-		A1B98E65207F026900827A46 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A1B98E65207F026900827A46 /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A1B98E66207F031B00827A46 /* BackgroundMusic.cpp in Sources */ = {isa = PBXBuildFile; fileRef = 724C531E0FBDBCEE000E4348 /* BackgroundMusic.cpp */; };
 		A1B98E67207F04B900827A46 /* Carousel.mm in Sources */ = {isa = PBXBuildFile; fileRef = A12302F3205738560075CBAD /* Carousel.mm */; };
 		A1B98E69207F04BE00827A46 /* Label.mm in Sources */ = {isa = PBXBuildFile; fileRef = A12302D6205737F40075CBAD /* Label.mm */; };
@@ -1518,7 +1518,7 @@
 		A1D3993A2171A0A800FD11C3 /* DOOM2-tvOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1D399392171A0A800FD11C3 /* DOOM2-tvOS.xcassets */; };
 		A1D3993B2171A0AD00FD11C3 /* DOOM-tvOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1D399372171A08C00FD11C3 /* DOOM-tvOS.xcassets */; };
 		A1D3993D2171A0FD00FD11C3 /* FinalDOOM-tvOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1D3993C2171A0FD00FD11C3 /* FinalDOOM-tvOS.xcassets */; };
-		A1DE84A0229F60BE0041E450 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A1DE84A0229F60BE0041E450 /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A1DE84A1229F60BE0041E450 /* dist.plist in Resources */ = {isa = PBXBuildFile; fileRef = 4364BF3E0F5CB25900F29317 /* dist.plist */; };
 		A1DE84A3229F60BE0041E450 /* DOOM_57.png in Resources */ = {isa = PBXBuildFile; fileRef = C8D1CF6713DE1EB600F0EAC6 /* DOOM_57.png */; };
 		A1DE84A4229F60BE0041E450 /* DOOM_114.png in Resources */ = {isa = PBXBuildFile; fileRef = C8D1CF6913DE1EF500F0EAC6 /* DOOM_114.png */; };
@@ -1789,7 +1789,7 @@
 		A1DE85BD229F610C0041E450 /* SIGIL.wad in Resources */ = {isa = PBXBuildFile; fileRef = A1DE85BB229F610B0041E450 /* SIGIL.wad */; };
 		A1DE85C3229F73950041E450 /* SIGIL-iOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1DE85C2229F73950041E450 /* SIGIL-iOS.xcassets */; };
 		A1DE85C7229F874F0041E450 /* SIGILLaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A1DE85C6229F874F0041E450 /* SIGILLaunchScreen.storyboard */; };
-		A1DE85CA229F88D20041E450 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* Default.png */; };
+		A1DE85CA229F88D20041E450 /* default.png in Resources */ = {isa = PBXBuildFile; fileRef = 43CF02FE0F56974E00E4A23D /* default.png */; };
 		A1DE85CB229F88D20041E450 /* r_drawflush.inl in Resources */ = {isa = PBXBuildFile; fileRef = A1A63E3020563345000955AE /* r_drawflush.inl */; };
 		A1DE85CC229F88D20041E450 /* SliderSkull~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = C8139AB413FADA9D0094C2C0 /* SliderSkull~ipad.png */; };
 		A1DE85CD229F88D20041E450 /* SliderSkull@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C8139AB213FADA800094C2C0 /* SliderSkull@2x.png */; };
@@ -2122,7 +2122,7 @@
 		4333CCE70F5CC23E00AE2B6F /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = /System/Library/Frameworks/AudioToolbox.framework; sourceTree = "<absolute>"; };
 		434669A30F8D08C000EA7D6D /* doom_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = doom_Prefix.pch; sourceTree = "<group>"; };
 		4364BF3E0F5CB25900F29317 /* dist.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = dist.plist; sourceTree = "<group>"; };
-		43CF02FE0F56974E00E4A23D /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		43CF02FE0F56974E00E4A23D /* default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = default.png; sourceTree = "<group>"; };
 		43CF03090F56D5C200E4A23D /* iphone_loop.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = iphone_loop.c; sourceTree = "<group>"; };
 		43E8D2DF0F4FC61E003F09B2 /* iphone_main.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = iphone_main.c; sourceTree = "<group>"; };
 		43E8D4DF0F51B48B003F09B2 /* OpenAL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenAL.framework; path = /System/Library/Frameworks/OpenAL.framework; sourceTree = "<absolute>"; };
@@ -2849,7 +2849,7 @@
 				A12302FA205783E70075CBAD /* base.iPack */,
 				C8D1CFA913E1CDC600F0EAC6 /* Default-Landscape~ipad.png */,
 				C8D1CFA713E1CDBD00F0EAC6 /* Default-Portrait~ipad.png */,
-				43CF02FE0F56974E00E4A23D /* Default.png */,
+				43CF02FE0F56974E00E4A23D /* default.png */,
 				C8D1CF8513DF792D00F0EAC6 /* Default@2x.png */,
 				C8D1CF8713DF79BC00F0EAC6 /* Default~ipad.png */,
 				C8D1CF6713DE1EB600F0EAC6 /* DOOM_57.png */,
@@ -3649,7 +3649,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43CF02FF0F56974E00E4A23D /* Default.png in Resources */,
+				43CF02FF0F56974E00E4A23D /* default.png in Resources */,
 				4364BF3F0F5CB25900F29317 /* dist.plist in Resources */,
 				A1B9E45D21700601003E9731 /* DOOM-iOS.xcassets in Resources */,
 				C8D1CF6813DE1EB600F0EAC6 /* DOOM_57.png in Resources */,
@@ -3750,7 +3750,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10638C8216EF7C700BDE196 /* Default.png in Resources */,
+				A10638C8216EF7C700BDE196 /* default.png in Resources */,
 				A10638C9216EF7C700BDE196 /* r_drawflush.inl in Resources */,
 				A10638CA216EF7C700BDE196 /* SliderSkull~ipad.png in Resources */,
 				A10638CB216EF7C700BDE196 /* SliderSkull@2x.png in Resources */,
@@ -3839,7 +3839,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10639D7216EFCEE00BDE196 /* Default.png in Resources */,
+				A10639D7216EFCEE00BDE196 /* default.png in Resources */,
 				A10639D8216EFCEE00BDE196 /* dist.plist in Resources */,
 				A10639D9216EFCEE00BDE196 /* DOOM_57.png in Resources */,
 				A10639DA216EFCEE00BDE196 /* DOOM_114.png in Resources */,
@@ -3942,7 +3942,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1063AF6216F012000BDE196 /* Default.png in Resources */,
+				A1063AF6216F012000BDE196 /* default.png in Resources */,
 				A1063AF7216F012000BDE196 /* r_drawflush.inl in Resources */,
 				A1063AF8216F012000BDE196 /* SliderSkull~ipad.png in Resources */,
 				A1063AF9216F012000BDE196 /* SliderSkull@2x.png in Resources */,
@@ -4032,7 +4032,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1870808216EB633006C013F /* Default.png in Resources */,
+				A1870808216EB633006C013F /* default.png in Resources */,
 				A1870809216EB633006C013F /* dist.plist in Resources */,
 				A187080A216EB633006C013F /* DOOM_57.png in Resources */,
 				A187080B216EB633006C013F /* DOOM_114.png in Resources */,
@@ -4134,7 +4134,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1B98E65207F026900827A46 /* Default.png in Resources */,
+				A1B98E65207F026900827A46 /* default.png in Resources */,
 				A1B98F90207F07E300827A46 /* r_drawflush.inl in Resources */,
 				A1B98E33207F025600827A46 /* SliderSkull~ipad.png in Resources */,
 				A1B98E34207F025600827A46 /* SliderSkull@2x.png in Resources */,
@@ -4223,7 +4223,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1DE84A0229F60BE0041E450 /* Default.png in Resources */,
+				A1DE84A0229F60BE0041E450 /* default.png in Resources */,
 				A1DE84A1229F60BE0041E450 /* dist.plist in Resources */,
 				A1DE84A3229F60BE0041E450 /* DOOM_57.png in Resources */,
 				A1DE84A4229F60BE0041E450 /* DOOM_114.png in Resources */,
@@ -4326,7 +4326,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1DE85CA229F88D20041E450 /* Default.png in Resources */,
+				A1DE85CA229F88D20041E450 /* default.png in Resources */,
 				A1DE85CB229F88D20041E450 /* r_drawflush.inl in Resources */,
 				A1DE85CC229F88D20041E450 /* SliderSkull~ipad.png in Resources */,
 				A1DE85CD229F88D20041E450 /* SliderSkull@2x.png in Resources */,
